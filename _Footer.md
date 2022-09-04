@@ -1,1 +1,1 @@
-Want to make a change? Open an [issue](https://github.com/willtheorangeguy/PyAvatar/issues)!
+Want to make a change? Open an [issue](https://github.com/Dog-Face-Development/PyAvatar/issues)!
